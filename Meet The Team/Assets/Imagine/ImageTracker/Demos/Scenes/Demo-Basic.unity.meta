@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4f3a054dcb46d4c268394f166ea2705c
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 240128
+  packageName: Imagine WebAR - Image Tracker
+  packageVersion: 1.9.0
+  assetPath: Assets/Imagine/ImageTracker/Demos/Scenes/Demo-Basic.unity
+  uploadId: 927000
